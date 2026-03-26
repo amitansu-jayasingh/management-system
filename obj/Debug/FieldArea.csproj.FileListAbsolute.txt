@@ -1,0 +1,7 @@
+C:\Users\amita\source\repos\BattlePoint\FieldArea\bin\Debug\FieldArea.exe.config
+C:\Users\amita\source\repos\BattlePoint\FieldArea\bin\Debug\FieldArea.exe
+C:\Users\amita\source\repos\BattlePoint\FieldArea\bin\Debug\FieldArea.pdb
+C:\Users\amita\source\repos\BattlePoint\FieldArea\obj\Debug\FieldArea.csproj.AssemblyReference.cache
+C:\Users\amita\source\repos\BattlePoint\FieldArea\obj\Debug\FieldArea.csproj.CoreCompileInputs.cache
+C:\Users\amita\source\repos\BattlePoint\FieldArea\obj\Debug\FieldArea.exe
+C:\Users\amita\source\repos\BattlePoint\FieldArea\obj\Debug\FieldArea.pdb
